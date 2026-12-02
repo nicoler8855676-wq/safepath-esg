@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>薪安導航 SafePath ESG｜福利精算 × 雙軌安全職缺 × ESG 共融賦能</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- 全域頂部導覽列：雙入口（入口一精算 / 入口二全站職缺）＋ B 端企業後台 -->
+  <header class="top-header">
+    <div class="top-header-inner">
+      <button type="button" class="brand-mark brand-mark-btn" data-action="go-home">
+        <div class="brand-logo" aria-hidden="true">薪</div>
+        <div class="brand-text">
+          <strong>薪安導航 SafePath ESG</strong>
+          <span>福利精算 × 雙軌安全職缺 × ESG 共融賦能</span>
+        </div>
+      </button>
+
+      <nav class="role-switcher" role="tablist" aria-label="入口與角色切換">
+        <button type="button" class="role-tab is-active" role="tab" aria-selected="true" data-top-tab="seeker">
+          🧮 入口一：福利精算
+        </button>
+        <button type="button" class="role-tab" role="tab" aria-selected="false" data-top-tab="explore">
+          🔍 入口二：全站職缺
+        </button>
+        <button type="button" class="role-tab" role="tab" aria-selected="false" data-top-tab="employer">
+          🏢 企業 ESG 後台
+          <span class="tab-count-badge" id="empAppCountBadge">4</span>
+        </button>
+      </nav>
+
+      <button type="button" class="header-util-btn" data-action="reset-all" title="恢復預設示範狀態">
+        ↺ 重置示範
+      </button>
+    </div>
+  </header>
+
+  <!-- 主內容渲染區 -->
+  <main id="appRoot" class="app-main"></main>
+
+  <!-- 彈窗容器（白話解釋 / 入口一註冊與自主揭露應徵 / 入口二投遞 / ESG 憑證預覽） -->
+  <div id="modalBackdrop" class="modal-backdrop" aria-hidden="true">
+    <div id="modalContent" class="modal-dialog" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <!-- 輕量提示容器 -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- 模組腳本（零依賴離線直開） -->
+  <script src="js/params.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/chart.js"></script>
+  <script src="js/seeker.js"></script>
+  <script src="js/employer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
